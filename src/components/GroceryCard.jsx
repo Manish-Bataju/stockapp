@@ -1,4 +1,4 @@
-import generateProductCode from '../data/logic/generateProductCode'; 
+ import generateProductCode from '../data/logic/generateProductCode'; 
 
 
 

@@ -1,17 +1,14 @@
 import './App.css';
-import ProductAddOnForm from './components/ProductAddOnForm';
-
+import { Testing } from './Testing';
 
 function App() {
  
   return (
-    <>
-      <div>
-        <h1>Manish here</h1>
-        <ProductAddOnForm/>
+    <div>
+      <h1>Hello there</h1>
+        <Testing/>
       </div>
-    </>
-  )
+   );
 }
 
 export default App
